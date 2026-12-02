@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "participant_id": "SIM01",
+  "session_id": "1",
+  "channel_names": [
+    "F7",
+    "FC5",
+    "T7",
+    "TP7",
+    "F8",
+    "FC3",
+    "C3",
+    "CP3"
+  ],
+  "sampling_rate_hz": 250,
+  "unit": "uV",
+  "samples_csv": "eeg.csv",
+  "opportunities": [
+    {
+      "trial_id": "t000",
+      "cue_s": 0,
+      "prompt_start_s": 2,
+      "prompt_end_s": 3,
+      "message_id": "water",
+      "should_deliver": true
+    },
+    {
+      "trial_id": "t001",
+      "cue_s": 8,
+      "prompt_start_s": 10,
+      "prompt_end_s": 11,
+      "message_id": null,
+      "should_deliver": false
+    }
+  ],
+  "motor_annotations": [
+    {
+      "trial_id": "t000",
+      "start_s": 0,
+      "end_s": 4,
+      "label": "rest"
+    },
+    {
+      "trial_id": "t000",
+      "start_s": 4,
+      "end_s": 8,
+      "label": "right"
+    },
+    {
+      "trial_id": "t001",
+      "start_s": 8,
+      "end_s": 12,
+      "label": "rest"
+    },
+    {
+      "trial_id": "t001",
+      "start_s": 12,
+      "end_s": 16,
+      "label": "other"
+    }
+  ],
+  "eligible_intervals_s": [
+    [
+      0,
+      16
+    ]
+  ]
+}
